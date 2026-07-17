@@ -48,6 +48,7 @@ outStockMergeUI_left <- function() {
     tsui::mdl_file(id = 'files_outStockMerge',label = '上传文件',fileType = '.xlsx'),
 
     shiny::actionButton('btn_outStockMerge_upload','上传文件'),
+    shiny::actionButton('btn_outStockMerge_sync','回传到ERP'),
 
 
 
