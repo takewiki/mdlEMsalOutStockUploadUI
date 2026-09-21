@@ -70,6 +70,9 @@ outStockMergeUI_right <- function() {
   res <- tagList(
 
 
+    tsui::mdl_dateRange(id = 'text_date_outStockMerge_FDate',label = '日期范围'),
+
+
     tsui::mdl_text2(id = 'text_outStockMerge_FBillNo',label = '单据编号',value = ''),
 
     shiny::actionButton('btn_outStockMerge_view','查询'),
