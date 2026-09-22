@@ -1,7 +1,7 @@
 Package: mdlEMsalOutStockUploadUI
 Type: Package
 Title: UI Package For DMS mdlEMsalOutStockUpload Module in R
-Version: 1.0.3
+Version: 1.0.4
 Author: hulilei
 Maintainer: hulilei <hulilei@takewiki.com.cn>
 Description: More about what it does (maybe more than one line)
@@ -13,3 +13,4 @@ RoxygenNote: 7.1.1
 Collate: 
     'salOutStock.R'
     'outStockMerge.R'
+    'arReceivable.R'
