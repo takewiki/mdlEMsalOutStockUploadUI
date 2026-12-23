@@ -68,7 +68,11 @@ outStockMergeUI_left <- function() {
 #' outStockMergeUI_bottom()
 outStockMergeUI_right <- function() {
   res <- tagList(
+    tsui::uiTemplate(templateName = '销售出库单更新模板'),
 
+    tsui::mdl_file(id = 'files_outStockMerge_update',label = '上传文件',fileType = '.xlsx'),
+
+    shiny::actionButton('btn_outStockMerge_upload_update','上传文件更新单据状态'),
 
     tsui::mdl_dateRange(id = 'text_date_outStockMerge_FDate',label = '日期范围'),
 
